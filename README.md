@@ -43,9 +43,6 @@ This notebook measures how often three iron biomarkers disagree, and how useful 
 - Results tables: prevalence, discordance and model performance
 - Figures: F1 and AUC plots, SHAP summary, `hgb_variance_weighted.pdf`, `feature_importance_weighted.pdf`, participant flowchart
 
-## Citation
-If you use this code, please cite:
-Adhya A, Banerjee N, Chatterjee P. Context-Aware Hematological Intelligence: I. Utility and Discordance of Iron Biomarkers in Anemia. *ACS Digital Medical Engineering* (submitted).
 
 ## Contact
 Prathit Chatterjee (corresponding author): prathit.chatterjee@ihub-data.iiit.ac.in
