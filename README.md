@@ -15,7 +15,7 @@ This notebook measures how often three iron biomarkers disagree, and how useful 
 ## Workflow
 | Step | Description | Language |
 |---|---|---|
-| 1 | Download and merge NHANES XPT files (demographics, CBC, iron panel, CRP, glycaemic markers, BMI). Exclude pregnant participants. Writes `NHANES_iron_no_pregnant.csv` and a missingness report. | Python |
+| 1 | Download and merge NHANES XPT files (demographics, CBC, iron panel, CRP, glycemic markers, BMI). Exclude pregnant participants. Writes `NHANES_iron_no_pregnant.csv` and a missingness report. | Python |
 | 2 | Apply the adult filter (≥ 18 y) and biomarker completeness checks. Writes `NHANES_iron_adult.csv`. | Python |
 | 3 | Classify anemia with logistic regression, random forest, SVM and XGBoost on demographic and iron-biomarker feature sets (stratified 10-fold CV, F1). | Python |
 | 4 | Compute the change in AUC for each biomarker within strata of CRP (≤ 3 / > 3 mg/L), diabetes (HbA1c ≥ 6.5% or glucose ≥ 126 mg/dL) and BMI (< 30 / ≥ 30). | Python |
@@ -42,7 +42,6 @@ This notebook measures how often three iron biomarkers disagree, and how useful 
 - Intermediate datasets: `NHANES_iron_no_pregnant.csv`, `NHANES_iron_adult.csv`
 - Results tables: prevalence, discordance and model performance
 - Figures: F1 and AUC plots, SHAP summary, `hgb_variance_weighted.pdf`, `feature_importance_weighted.pdf`, participant flowchart
-
 
 ## Contact
 Prathit Chatterjee (corresponding author): prathit.chatterjee@ihub-data.iiit.ac.in
