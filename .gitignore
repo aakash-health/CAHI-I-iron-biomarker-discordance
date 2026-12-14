@@ -1,0 +1,7 @@
+*.csv
+*.xpt
+*.XPT
+.ipynb_checkpoints/
+__pycache__/
+.Rhistory
+.DS_Store
